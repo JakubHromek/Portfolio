@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="webCss.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;400;550;700;900&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="block">
+        <header class="layout-flex layout-flex--space-between layout-flex--medium-device page-header conteiner">
+            <div>
+                <h1 class="page-title">
+                    <span class="page-title__intro">Hello, My name is </span> 
+                    <span class="page-title__name">Jane Doe</span>
+                    <span class="page-title__role">Full-Stack Developer</span>
+                </h1>
+                <p class="header__description">
+                    I design and develop services for customers of all sizes, specializing in creating
+                    stylish, modern websites, web services and online stores
+                </p>
+                <nav>
+                    <ul class="menu layout-flex layout-grid--small-device">
+                        <li class="menu__item"><a href="#biography">Biography</a></li>
+                        <li class="menu__item"><a href="#What-I-do">What I Do?</a></li>
+                        <li class="menu__item"><a href="#Awards">Awards</a></li>
+                        <li class="menu__item"><a href="#Experience">Experience</a></li>
+                        <li class="menu__item"><a href="#My-Portfolio">My Portfolio</a></li>
+                        <li class="menu__item"><a href="#Contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <img class="page-header__img" src="images/avatar.svg" alt="Logo">
+        </header>
+    </div>
+    <main>
+        <div class="block block--second">
+            <section id="biography" class="layout-flex layout-flex--medium-device conteiner">
+                <figure class="avatar-with-text layout-flex layout-flex--column-Acenter">
+                    <img src="images/avatar.svg" class="avatar-with-text__avatar" alt="Logo">
+                    <figcaption class="avatar-with-text__text-group">
+                        <h3> Jane Doe</h3>
+                        <p class="avatar-with-text__role">Full-Stack Developer </p>
+                    </figcaption>
+                </figure>
+                <div>
+                    <h2 class="chapter-title">Biography</h2>
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce mauris nulla, 
+                        fermentum nec dictum a, vestibulum eu urna. Curabitur et ultrices tellus. 
+                        Ut sollicitudin tortor at efficitur tempus.
+                    </p>
+                    <p>Praesent mi ipsum, aliquam eu ipsum dignissim, pulvinar aliquam nunc. Nullam sagittis 
+                        id magna quis bibendum. Nullam quis pharetra orci. Proin mattis nisi in nulla consectetur 
+                        bibendum. Nunc vehicula mauris non enim fringilla, non vestibulum sem pulvinar. Nullam 
+                        ac semper tortor, et gravida arcu.
+                    </p>
+                    <p>Donec placerat tempor quam, id elementum justo porta suscipit. Fusce non tristique mi. Vestibulum 
+                        non turpis sollicitudin, dictum dui blandit, tincidunt nibh. Sed volutpat ligula vitae 
+                        metus eleifend cursus. Ut egestas convallis metus sed fermentum.
+                    </p>
+                </div>
+            </section>
+            <div class="separator conteiner"></div>
+            <section id="What-I-do" class="conteiner">
+                <h2 class="chapter-title">What I do?</h2>
+                <div class="layout-flex layout-flex--medium-device">
+                    <div class="card-flex card-flex--circle-behind card-flex--column-left">
+                        <img class="icons" src="images/pencil-alt-solid.svg" alt="pencil logo">
+                        <h4>Web Design</h4>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce mauris nulla, 
+                            fermentum nec dictum a, vestibulum eu urna.</p>
+                    </div>
+                    <div class="card-flex card-flex--circle-behind card-flex--column-left">
+                        <img class="icons" src="images/desktop-solid.svg" alt="desktop logo">
+                        <h4>Web Development</h4>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce mauris nulla, 
+                            fermentum nec dictum a, vestibulum eu urna</p>
+                    </div>
+                    <div class="card-flex card-flex--circle-behind card-flex--column-left">
+                        <img class="icons"  src="images/bullseye-solid.svg" alt="bullseye logo">
+                        <h4>Seo Marketing</h4>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce mauris nulla, 
+                            fermentum nec dictum a, vestibulum eu urna</p>                    
+                    </div>
+                </div>
+            </section>
+            <section id="Awards" class="conteiner">
+                <h2 class="chapter-title"> Awards </h2>
+                <div class="layout-grid layout-grid--columns-3-100">
+                    <div class="card-flex card-flex--column-center">
+                        <img class="trophy" src="images/trophy-solid.svg" alt="trophy">
+                        <span class="trophy--text">Creating Designer</span>
+                    </div>
+                    <div class="card-flex card-flex--column-center">
+                        <img class="trophy" src="images/trophy-solid.svg" alt="trophy">
+                        <span class="trophy--text">Yearly Best Performer</span>
+                    </div>
+                    <div class="card-flex card-flex--column-center">
+                        <img class="trophy" src="images/trophy-solid.svg" alt="trophy">
+                        <span class="trophy--text">Best Learner Award</span>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <div class="block">
+            <section id="Experience" class="conteiner">
+                <h2 class="chapter-title">Experience</h2>
+                <div class="layout-grid layout-grid--rows-3">
+                    <article class="card-flex card-flex--row-left background-secondery">
+                        <div class="card-flex__left-item">
+                            <span>
+                                <time datetime="2021-02">Feb 2021</time> - Present
+                            </span>
+                            <span class="card-flex__left-item__timer card-flex__left-item__timer--full-time">
+                                Full Time
+                            </span>
+                        </div>
+                        <div class="card-flex__right-item">
+                            <h4>
+                                Google LLC – Sr. Front-end Engineer
+                            </h4>
+                            <p>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur tellus nibh, pretium eu ultricies at, scelerisque lobortis quam. Nullam eu augue id mauris mattis viverra in sit amet ex. Cras tincidunt dui eu ex congue eleifend. Cras tincidunt dui eu ex congue eleifend.
+                            </p>
+                        </div>
+                    </article>
+                    <article class="card-flex card-flex--row-left background-secondery">
+                        <div class="card-flex__left-item">
+                            <span>
+                                <time datetime="2020-03">Mar 2020</time> - Present
+                            </span>
+                            <span class="card-flex__left-item__timer card-flex__left-item__timer--part-time">
+                                Part Time
+                            </span>
+                        </div>
+                        <div class="card-flex__right-item">
+                            <h4>
+                                Ridin IT - Visual Designer
+                            </h4>
+                            <p>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur tellus nibh, pretium eu ultricies at, scelerisque lobortis quam. Nullam eu augue id mauris mattis viverra in sit amet ex. Cras tincidunt dui eu ex congue eleifend. Cras tincidunt dui eu ex congue eleifend.
+                            </p>
+                        </div>
+                    </article>
+                    <article class="card-flex card-flex--row-left background-secondery">
+                        <div class="card-flex__left-item">
+                            <span>
+                                <time datetime="2019-01">Jan 2019</time> - Present
+                            </span>
+                            <span class="card-flex__left-item__timer card-flex__left-item__timer--full-time">
+                                Full Time
+                            </span>
+                        </div>
+                        <div class="card-flex__right-item">
+                            <h4>
+                                IB Themes - Animation Artist
+                            </h4>
+                            <p>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur tellus nibh, pretium eu ultricies at, scelerisque lobortis quam. Nullam eu augue id mauris mattis viverra in sit amet ex. Cras tincidunt dui eu ex congue eleifend. Cras tincidunt dui eu ex congue eleifend.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <section id="My-Portfolio" class="conteiner">
+                <h2 class="chapter-title">My Portfolio</h2>
+                <div class="layout-grid layout-grid--columns-3-300">
+                    <article>
+                        <img class="placeholders" src="https://dummyimage.com/640x360/f7f7ff/555" alt="obrazek">
+                        <h4>Lorem ipsum</h4>
+                        <time datetime="2305-07-13">07/13/2305</time>
+                        <p> Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quos, rerum! Iste dolorem exas necessitatibus laudantium sint quam. </p>
+                    </article>
+                    <article>
+                        <img class="placeholders" src="https://dummyimage.com/640x360/f7f7ff/555" alt="obrazek">
+                        <h4>Lorem ipsum</h4>
+                        <time datetime="2305-07-13">07/13/2305</time>
+                        <p> Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quos, rerum! Iste dolorem exas necessitatibus laudantium sint quam. </p>
+                    </article>
+                    <article>
+                        <img class="placeholders" src="https://dummyimage.com/640x360/f7f7ff/555" alt="obrazek">
+                        <h4>Lorem ipsum</h4>
+                        <time datetime="2305-07-13">07/13/2305</time>
+                        <p> Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quos, rerum! Iste dolorem exas necessitatibus laudantium sint quam. </p>
+                    </article>
+                    <article>
+                        <img class="placeholders" src="https://dummyimage.com/640x360/f7f7ff/555" alt="obrazek">
+                        <h4>Lorem ipsum</h4>
+                        <time datetime="2305-07-13">07/13/2305</time>
+                        <p> Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quos, rerum! Iste dolorem exas necessitatibus laudantium sint quam. </p>
+                    </article>
+                    <article>
+                        <img class="placeholders" src="https://dummyimage.com/640x360/f7f7ff/555" alt="obrazek">
+                        <h4 >Lorem ipsum</h4>
+                        <time datetime="2305-07-13">07/13/2305</time>
+                        <p> Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quos, rerum! Iste dolorem exas necessitatibus laudantium sint quam. </p>
+                    </article>
+                    <article>
+                        <img class="placeholders" src="https://dummyimage.com/640x360/f7f7ff/555" alt="obrazek">
+                        <h4>Lorem ipsum</h4>
+                        <time datetime="2305-07-13">07/13/2305</time>
+                        <p> Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quos, rerum! Iste dolorem exas necessitatibus laudantium sint quam. </p>
+                    </article>
+                </div>
+            </section>
+        </div> 
+        <div class="block block--second">
+            <section id="Contact" class="conteiner">
+                <h2 class="chapter-title">Contact</h2>
+                <div class="layout-flex layout-flex--medium-device">
+                    <div class="layout-flex__item">
+                        <h3>What's your story? Get in touch</h3>
+                        <p>Always available for freelancing if the right project comes
+                            along, Feel free to contact me
+                        </p>
+                        <address class="layout-flex">
+                            <img class="small-icons" src="images/map-marker-alt-solid.svg" alt="">
+                            Champ de Mars, 5 Av. Anatole France, 75007 Paris, Francie
+                        </address>
+                        <address class="layout-flex">
+                            <img class="small-icons" src="images/envelope-regular.svg" alt="">
+                            <span> support@domain.com</span>
+                        </address>
+                        <address class="layout-flex">
+                            <img class="small-icons" src="images/mobile-alt-solid.svg" alt="">
+                            <span> 555-2368</span>
+                        </address>
+                    </div>
+                    <div class="layout-flex__item">
+                        <h3>Say Something</h3>
+                        <div class="layout-grid layout-grid--columns-2">
+                            <input type="text" class="form__input form__input--half" placeholder="Full name" required>
+                            <input type="email" class="form__input form__input--half" placeholder="Email address" required>
+                            <input type="text" class="form__input form__input--full" placeholder="Subject">
+                            <textarea placeholder="Type comment" class="form__textarea" rows="4" required ></textarea>
+                        </div>
+                        <button type="submit" class="form__button">Send Mesage</button>
+                    </div>
+                </div>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.9914410253436!2d2.2919063767779204!3d48.85837360070728!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e2964e34e2d%3A0x8ddca9ee380ef7e0!2zRWlmZmVsb3ZhIHbEm8W-!5e0!3m2!1scs!2scz!4v1746806715536!5m2!1scs!2scz" width="600" height="450" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="map"></iframe>
+            </section>
+        </div>
+    </main>
+    <div class="block">
+        <footer class="layout-flex layout-flex--space-between layout-flex--Acenter plus-margin-1 conteiner">
+            <div class="layout-flex layout-flex--row">
+                <a href="#" class="small-icons"><img src="images/twitter-square-brands.svg" alt="twitter"></a>
+                <a href="#" class="small-icons"><img src="images/facebook-square-brands.svg" alt="facebook"></a>
+            </div>
+            <small> © Lorem ipsum dolor sit amet 2022</small>
+        </footer>
+    </div>
+</body>
+</html>
